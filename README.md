@@ -35,7 +35,7 @@ Tonton presentasi video penjelas komprehensif Bab 1–9 mengenai audit forensik 
   <p>
     <b>▶️ <a href="https://youtube.com" target="_blank">Klik di sini untuk memutar Video Presentasi di YouTube</a></b>
     <br>
-    <em>Format: Explainer 16:9 Classic Style | Runtun Waktu 58 Detik Fase Pengereman Darurat & Tabrakan</em>
+    <em> Runtun Waktu 58 Detik Fase Pengereman Darurat & Tabrakan</em>
   </p>
 </div>
 
