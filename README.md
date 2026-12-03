@@ -27,15 +27,16 @@ Tonton presentasi video penjelas komprehensif Bab 1–9 mengenai audit forensik 
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=_eavoOaYZF0" target="_blank">
-    <img src="[suspicious link removed]" alt="Exploratory Data Analysis Data Logger KA 4B - KNKT.26.04.03.02" width="850" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.35);">
+    <img src="https://ytimg.com" alt="Exploratory Data Analysis Data Logger KA 4B: Audit Forensik KNKT.26.04.03.02" width="850">
   </a>
   <br>
-  <p align="center">
-    <b>▶️ <a href="https://www.youtube.com/watch?v=_eavoOaYZF0" target="_blank">Klik di sini untuk Memutar Video Presentasi di YouTube</a></b>
+  <p>
+    <b>▶️ <a href="https://www.youtube.com/watch?v=_eavoOaYZF0" target="_blank">Klik di sini untuk memutar Video Presentasi di YouTube</a></b>
     <br>
     <em>Format: Explainer 16:9 Classic Style | Runtun Waktu 58 Detik Fase Pengereman Darurat & Tabrakan</em>
   </p>
 </div>
+
 
 ### ⏱️ Navigasi Bab Video (Chapters):
 * `00:00` - **Bab 1:** Formulasi Masalah Descriptive Time-Series EDA & Filosofi Tukey
