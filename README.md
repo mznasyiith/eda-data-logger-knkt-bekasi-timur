@@ -18,7 +18,7 @@
 > [!IMPORTANT]
 > Repository ini menganalisis transkripsi Tabel 6–10 dari laporan KNKT, bukan file biner atau ekspor mentah perangkat Data Logger. Hasil EDA tidak menetapkan penyebab kecelakaan, kesalahan personel, kegagalan persinyalan, ataupun hubungan kausal.
 
-## Cerita analisis dalam 5 menit
+
 
 Proyek ini menelaah rekaman parameter operasi lokomotif KA 4B dalam rentang waktu yang dicantumkan pada laporan KNKT. Tujuannya memeriksa kualitas data, memahami perubahan parameter, dan menyiapkan dasar analisis lanjutan yang dapat direproduksi.
 ---
