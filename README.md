@@ -21,7 +21,50 @@
 ## Cerita analisis dalam 5 menit
 
 Proyek ini menelaah rekaman parameter operasi lokomotif KA 4B dalam rentang waktu yang dicantumkan pada laporan KNKT. Tujuannya memeriksa kualitas data, memahami perubahan parameter, dan menyiapkan dasar analisis lanjutan yang dapat direproduksi.
+---
 
+## 📺 Video Walkthrough & Presentasi Lengkap (16:9)
+
+Tonton presentasi video penjelas komprehensif Bab 1–9 mengenai audit forensik rekaman Data Logger lokomotif KA 4B:
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=_eavoOaYZF0" target="_blank">
+    <img src="[suspicious link removed]" alt="Exploratory Data Analysis Data Logger KA 4B - KNKT.26.04.03.02" width="850" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.35);">
+  </a>
+  <br>
+  <p align="center">
+    <b>▶️ <a href="https://www.youtube.com/watch?v=_eavoOaYZF0" target="_blank">Klik di sini untuk Memutar Video Presentasi di YouTube</a></b>
+    <br>
+    <em>Format: Explainer 16:9 Classic Style | Runtun Waktu 58 Detik Fase Pengereman Darurat & Tabrakan</em>
+  </p>
+</div>
+
+### ⏱️ Navigasi Bab Video (Chapters):
+* `00:00` - **Bab 1:** Formulasi Masalah Descriptive Time-Series EDA & Filosofi Tukey
+* `01:20` - **Bab 2:** Ekstraksi Data Primer KNKT & Batasan Bukti Mandiri Lokomotif
+* `02:40` - **Bab 3:** Inspeksi Struktur Matriks 58x16 & Peringatan Bias Agregasi
+* `04:05` - **Bab 4:** Taksonomi Missing Data (Struktural vs. Sensor Shock Overload)
+* `05:30` - **Bab 5:** Karakteristik Distribusi (Skewness -0,958) & Dekomposisi 4 Fase Rem
+* `07:00` - **Bab 6:** Preservasi Satuan Asli & Rekayasa Temporal `elapsed_seconds`
+* `08:15` - **Bab 7:** Dinamika Laju Deselerasi Derivatif ($|\Delta v/\Delta t|$) & Sanggahan Autokorelasi
+* `09:40` - **Bab 8:** Evaluasi Pagar Tukey IQR (0 Outlier) & Kritik Asumsi IID
+* `11:00` - **Bab 9:** Rekonstruksi Kronologi 5 Titik Kritis & Rekomendasi PINN / CPD
+* `12:15` - Penutup & Verifikasi Integritas Bukti Forensik
+
+---
+
+## 📑 Dokumen Laporan & Referensi Resmi
+
+* 📖 **Laporan Lengkap Bab 1–9 (Markdown):**  
+  [`reports/Laporan_EDA_KNKT_Bekasi_Timur.md`](reports/Laporan_EDA_KNKT_Bekasi_Timur.md)
+* 📄 **Laporan Akhir Investigasi KNKT (PDF Resmi):**  
+  [KNKT.26.04.03.02-Final-Report.pdf](https://knkt.go.id/Repo/Files/Laporan/Perkeretaapian/2026/KNKT.26.04.03.02-Final-Report.pdf)
+* 📊 **Artefak Visualisasi Resolusi Tinggi:**
+  * Multi-panel Time-Series: `eda_ka4b_multipanel_timeseries.png`
+  * Evaluasi Laju Deselerasi: `eda_ka4b_deselerasi_derivatif.png`
+  * Sebaran & Pagar IQR: `eda_ka4b_distribusi_pencilan_iqr.png`
+
+---
 | Tahap | Pertanyaan | Keluaran |
 |---|---|---|
 | 1. Memahami masalah | Apa yang dapat dijawab rekaman lokomotif? | Ruang lingkup dan batas analisis |
