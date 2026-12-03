@@ -23,8 +23,6 @@
 Proyek ini menelaah rekaman parameter operasi lokomotif KA 4B dalam rentang waktu yang dicantumkan pada laporan KNKT. Tujuannya memeriksa kualitas data, memahami perubahan parameter, dan menyiapkan dasar analisis lanjutan yang dapat direproduksi.
 ---
 
-## 📺 Video Walkthrough & Presentasi Lengkap (16:9)
-
 Tonton presentasi video penjelas komprehensif Bab 1–9 mengenai audit forensik rekaman Data Logger lokomotif KA 4B:
 
 <div align="center">
