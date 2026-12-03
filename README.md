@@ -23,11 +23,13 @@
 Proyek ini menelaah rekaman parameter operasi lokomotif KA 4B dalam rentang waktu yang dicantumkan pada laporan KNKT. Tujuannya memeriksa kualitas data, memahami perubahan parameter, dan menyiapkan dasar analisis lanjutan yang dapat direproduksi.
 ---
 
+
+
 Tonton presentasi video penjelas komprehensif Bab 1–9 mengenai audit forensik rekaman Data Logger lokomotif KA 4B:
 
 <div align="center">
   <a href="https://youtube.com" target="_blank">
-    <img src="thumbnail-video.jpg.png" alt="Exploratory Data Analysis Data Logger KA 4B: Audit Forensik KNKT.26.04.03.02" width="850">
+    <img src="assets/thumbnail-video.jpg.png" alt="Exploratory Data Analysis Data Logger KA 4B: Audit Forensik KNKT.26.04.03.02" width="850">
   </a>
   <br>
   <p>
@@ -36,7 +38,6 @@ Tonton presentasi video penjelas komprehensif Bab 1–9 mengenai audit forensik 
     <em>Format: Explainer 16:9 Classic Style | Runtun Waktu 58 Detik Fase Pengereman Darurat & Tabrakan</em>
   </p>
 </div>
-
 
 
 
