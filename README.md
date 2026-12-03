@@ -59,10 +59,7 @@ Tonton presentasi video penjelas komprehensif Bab 1–9 mengenai audit forensik 
   [`reports/Laporan_EDA_KNKT_Bekasi_Timur.md`](reports/Laporan_EDA_KNKT_Bekasi_Timur.md)
 * 📄 **Laporan Akhir Investigasi KNKT (PDF Resmi):**  
   [KNKT.26.04.03.02-Final-Report.pdf](https://knkt.go.id/Repo/Files/Laporan/Perkeretaapian/2026/KNKT.26.04.03.02-Final-Report.pdf)
-* 📊 **Artefak Visualisasi Resolusi Tinggi:**
-  * Multi-panel Time-Series: `eda_ka4b_multipanel_timeseries.png`
-  * Evaluasi Laju Deselerasi: `eda_ka4b_deselerasi_derivatif.png`
-  * Sebaran & Pagar IQR: `eda_ka4b_distribusi_pencilan_iqr.png`
+
 
 ---
 | Tahap | Pertanyaan | Keluaran |
